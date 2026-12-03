@@ -873,54 +873,40 @@ videoPlayer.addEventListener("dblclick", () => {
 
 // Define videos for Units
 const unitVideos = {
+
     0: {
         6: ["KBNGESS_KidsBox_Level3_Unit0_Language_video_converted"],
+
         7: [
             "KBNGESS_KidsBox_Level3_Unit0_Song_video_converted",
             "KBNGESS_KidsBox_Level3_Unit0_Karaoke_video_converted"
         ],
-        8: ["KBNGESS_KidsBox_Level3_Unit0_Locks_sounds_and_spelling_video_converted"],
-        9: ["KBNGESS_KidsBox_Level3_Unit0_Story_video_converted"]
-        },
-    1: {
-        24: ["br2e_p-i_v1_1","br2e_p-i_v1_2","br2e_p-i_v1_3"],
-        25: ["br2e_p-i_v1_4final"]
-    },
 
-    2: {
-        44: ["br2e_p-i_v2_1"],
-        45: ["br2e_p-i_v2_2","br2e_p-i_v2_3"]
+        8: ["KBNGESS_KidsBox_Level3_Unit0_Locks_sounds_and_spelling_video_converted"],
+
+        9: ["KBNGESS_KidsBox_Level3_Unit0_Story_video_converted"]
     },
 
     3: {
-        64: ["br2e_p-i_v3_1"],
-        65: ["br2e_p-i_v3_2"]
-    },
-
-    4: {
-        84: ["br2e_p-i_v4_1"],
-        85: ["br2e_p-i_v4_2"]
-    }
-
-      5: {
-        24: ["br2e_p-i_v1_1","br2e_p-i_v1_2","br2e_p-i_v1_3"],
+        24: ["br2e_p-i_v1_1", "br2e_p-i_v1_2", "br2e_p-i_v1_3"],
         25: ["br2e_p-i_v1_4final"]
     },
 
     6: {
         44: ["br2e_p-i_v2_1"],
-        45: ["br2e_p-i_v2_2","br2e_p-i_v2_3"]
+        45: ["br2e_p-i_v2_2", "br2e_p-i_v2_3"]
     },
 
-    7: {
+    9: {
         64: ["br2e_p-i_v3_1"],
         65: ["br2e_p-i_v3_2"]
     },
 
-    8: {
+    12: {
         84: ["br2e_p-i_v4_1"],
         85: ["br2e_p-i_v4_2"]
     }
+
 };
 // Click event for video icon (Student Book only)
 videoBtn.addEventListener("click", function(e) {
