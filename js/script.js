@@ -765,14 +765,8 @@ else {
 }
 
     // Extract unit number
-const unitMatch = pageSrc.match(/unit[_ ](\d+)/i);
-
-if (!unitMatch) {
-    console.error("Could not identify unit:", pageSrc);
-    return;
-}
-
-const unit = parseInt(unitMatch[1]);    if (!unitMatch) return;
+    const unitMatch = pageSrc.match(/unit_(\d+)/i);
+    if (!unitMatch) return;
     const unit = parseInt(unitMatch[1]);
 
     // Extract page number
@@ -826,30 +820,10 @@ const unit = parseInt(unitMatch[1]);    if (!unitMatch) return;
         btn.textContent = `Audio ${trackNumber}`;
 
         btn.addEventListener("click", () => {
-            const folder = bookType === "student"
-    ? "student-book-audios"
-    : "activity_book_audios";
-
-const audioPath = `audios/${folder}/Unit ${unit}/${track}.mp3`;
-
-console.log("AUDIO DEBUG:", {
-    bookType,
-    unit,
-    pageNum,
-    track,
-    audioPath
-});
-
-audioSource.src = audioPath;
-audioPlayer.load();
-
-audioPlayer.onerror = function() {
-    console.error("AUDIO FAILED TO LOAD:", audioSource.src);
-};
-
-showAudioPlayer();
-audioPlayer.controls = true;
-audioPlayer.setAttribute("controlsList", "nodownload"); 
+            const folder = bookType === "student" ? "student-book-audios" : "activity_book_audios";
+            audioSource.src = `audios/${folder}/Unit ${unit}/${track}.mp3`;
+            audioPlayer.load();
+            showAudioPlayer(); // <-- use the new function
             audioPlayer.controls = true;
             audioPlayer.setAttribute("controlsList", "nodownload");
         });
