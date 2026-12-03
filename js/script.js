@@ -765,7 +765,7 @@ else {
 }
 
     // Extract unit number
-    const unitMatch = pageSrc.match(/unit_(\d+)/i);
+    const unitMatch = pageSrc.match(/unit (\d+)/i);
     if (!unitMatch) return;
     const unit = parseInt(unitMatch[1]);
 
@@ -887,26 +887,121 @@ const unitVideos = {
         9: ["KBNGESS_KidsBox_Level3_Unit0_Story_video_converted"]
     },
 
+   1: {
+        12: ["KBNGESS_KidsBox_Level3_Unit1_Language_video_converted"],
+
+        13: [
+            "KBNGESS_KidsBox_Level3_Unit1_Karaoke_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit1_Song_video_converted"
+        ],
+
+        14: ["KBNGESS_KidsBox_Level3_Unit1_CLIL_video_converted"],
+
+        15: ["KBNGESS_KidsBox_Level3_Unit1_Story_video_converted"]
+    },
+
+    2: {
+       19: [
+            "KBNGESS_KidsBox_Level3_Unit2_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit2_Karaoke_video_converted"
+        ],
+
+        20: ["KBNGESS_KidsBox_Level3_Unit2_Language_video_converted"],
+
+        22: ["KBNGESS_KidsBox_Level3_Unit2_Locks_sounds_and_spelling_video_converted"],
+
+        23: ["KBNGESS_KidsBox_Level3_Unit2_Story_video_converted"]
+    },
+
     3: {
-        24: ["br2e_p-i_v1_1", "br2e_p-i_v1_2", "br2e_p-i_v1_3"],
-        25: ["br2e_p-i_v1_4final"]
+       29: [
+            "KBNGESS_KidsBox_Level3_Unit3_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit3_Karaoke_video_converted"
+        ],
+
+        30: ["KBNGESS_KidsBox_Level3_Unit3_Language_video_converted"],
+
+        32: ["KBNGESS_KidsBox_Level3_Unit3_Locks_sounds_and_spelling_video_converted"],
+
+        36: ["KBNGESS_KidsBox_Level3_Unit3_Story_video_converted"],
+
+        37: ["KBNGESS_KidsBox_Level3_Unit3_CLIL_video_converted"]
+    },
+
+    4: {
+         38: ["KBNGESS_KidsBox_Level3_Unit4_Language_video_converted"],
+
+        39: [
+            "KBNGESS_KidsBox_Level3_Unit4_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit4_Karaoke_video_converted"
+      ],
+
+        40: ["KBNGESS_KidsBox_Level3_Unit4_Locks_sounds_and_spelling_video_converted"],
+
+        41: ["KBNGESS_KidsBox_Level3_Unit4_Story_video_converted"],
+
+        42: ["KBNGESS_KidsBox_Level3_Unit4_Story_video_converted"]
+    },
+    
+    5: {
+          48: ["KBNGESS_KidsBox_Level3_Unit5_Language_video_converted"],
+
+        49: [
+            "KBNGESS_KidsBox_Level3_Unit5_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit5_Karaoke_video_converted"
+        ],
+
+        50: ["KBNGESS_KidsBox_Level3_Unit5_Locks_sounds_and_spelling_video_converted"],
+
+        51: ["KBNGESS_KidsBox_Level3_Unit5_Story_video_converted"],
+
+        52: ["KBNGESS_KidsBox_Level3_Unit5_CLIL_video_converted"]
     },
 
     6: {
-        44: ["br2e_p-i_v2_1"],
-        45: ["br2e_p-i_v2_2", "br2e_p-i_v2_3"]
+        56: ["KBNGESS_KidsBox_Level3_Unit6_Language_video_converted"],
+
+        57: [
+            "KBNGESS_KidsBox_Level3_Unit6_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit6_Karaoke_video_converted"
+        ],
+
+        58: ["KBNGESS_KidsBox_Level3_Unit6_Locks_sounds_and_spelling_video_converted"],
+
+        59: ["KBNGESS_KidsBox_Level3_Unit6_Story_video_converted"],
+
+        60: ["KBNGESS_KidsBox_Level3_Unit6_CLIL_video_converted"]
     },
 
-    9: {
-        64: ["br2e_p-i_v3_1"],
-        65: ["br2e_p-i_v3_2"]
+    7: {
+          66: ["KBNGESS_KidsBox_Level3_Unit7_Language_video_converted"],
+
+        67: [
+            "KBNGESS_KidsBox_Level3_Unit7_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit7_Karaoke_video_converted"
+        ],
+
+        68: ["KBNGESS_KidsBox_Level3_Unit7_Locks_sounds_and_spelling_video_converted"],
+
+        69: ["KBNGESS_KidsBox_Level3_Unit7_Story_video_converted"],
+
+        70: ["KBNGESS_KidsBox_Level3_Unit7_CLIL_video_converted"]
     },
 
-    12: {
-        84: ["br2e_p-i_v4_1"],
-        85: ["br2e_p-i_v4_2"]
+     8: {
+        74: ["KBNGESS_KidsBox_Level3_Unit8_Language_video_converted"],
+
+        75: [
+            "KBNGESS_KidsBox_Level3_Unit8_Song_video_converted",
+            "KBNGESS_KidsBox_Level3_Unit8_Karaoke_video_converted"
+        ],
+
+        76: ["KBNGESS_KidsBox_Level3_Unit8_Locks_sounds_and_spelling_video_converted"],
+
+        77: ["KBNGESS_KidsBox_Level3_Unit8_Story_video_converted"],
+
+        78: ["KBNGESS_KidsBox_Level3_Unit8_CLIL_video_converted"]
     }
-
 };
 // Click event for video icon (Student Book only)
 videoBtn.addEventListener("click", function(e) {
