@@ -765,7 +765,7 @@ else {
 }
 
     // Extract unit number
-    const unitMatch = pageSrc.match(/unit (\d+)/i);
+    const unitMatch = pageSrc.match(/unit_(\d+)/i);
     if (!unitMatch) return;
     const unit = parseInt(unitMatch[1]);
 
@@ -821,7 +821,7 @@ else {
 
         btn.addEventListener("click", () => {
             const folder = bookType === "student" ? "student-book-audios" : "activity_book_audios";
-            audioSource.src = `audios/${folder}/unit_${unit}/${track}.mp3`;
+            audioSource.src = `audios/${folder}/unit ${unit}/${track}.mp3`;
             audioPlayer.load();
             showAudioPlayer(); // <-- use the new function
             audioPlayer.controls = true;
