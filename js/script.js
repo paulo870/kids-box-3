@@ -821,7 +821,7 @@ else {
 
         btn.addEventListener("click", () => {
             const folder = bookType === "student" ? "student-book-audios" : "activity_book_audios";
-            audioSource.src = `audios/${folder}/unit ${unit}/${track}.mp3`;
+            audioSource.src = `audios/${folder}/Unit ${unit}/${track}.mp3`;
             audioPlayer.load();
             showAudioPlayer(); // <-- use the new function
             audioPlayer.controls = true;
