@@ -271,18 +271,14 @@ function loadStudentUnit(unitNumber) {
     let pageNumbers = [];
     switch(unitNumber) {
         case "0": pageNumbers = [4,5,6,7,8,9]; break;   
-        case "1": pageNumbers = [4,5,6,7,8,9]; break;
-        case "2": pageNumbers = [12,13,14,15,16,17]; break;
-        case "3": pageNumbers = [18,19,20,21,22,23,24,25]; break;
-        case "4": pageNumbers = [26,27,28,29,30,31]; break;
-        case "5": pageNumbers = [32,33,34,35,36,37]; break;
-        case "6": pageNumbers = [38,39,40,41,42,43,44,45]; break;
-        case "7": pageNumbers = [46,47,48,49,50,51]; break;
-        case "8": pageNumbers = [52,53,54,55,56,57]; break;
-        case "9": pageNumbers = [58,59,60,61,62,63,64,65]; break;
-        case "10": pageNumbers = [66,67,68,69,70,71]; break;
-        case "11": pageNumbers = [72,73,74,75,76,77]; break;
-        case "12": pageNumbers = [78,79,80,81,82,83,84,85]; break;
+        case "1": pageNumbers = [10,11,12,13,14,15,16,17]; break;
+        case "2": pageNumbers = [18,19,20,21,22,23,24,25,26,27]; break;
+        case "3": pageNumbers = [28,29,30,31,32,33,34,35]; break;
+        case "4": pageNumbers = [36,37,38,39,40,41,42,43,44,45]; break;
+        case "5": pageNumbers = [46,47,48,49,50,51,52,53]; break;
+        case "6": pageNumbers = [54,55,56,57,58,59,60,61,62,63]; break;
+        case "7": pageNumbers = [64,65,66,67,68,69,70,71]; break;
+        case "8": pageNumbers = [72,73,74,75,76,77,78,79,80,81]; break;
         default: pageNumbers = []; break;
 
     }
@@ -308,6 +304,7 @@ function loadActivityUnit(unitNumber) {
 
     let pageNumbers = [];
     switch(unitNumber) {
+        case "0": pageNumbers = [4,5,6,7,8,9]; break; 
         case "1": pageNumbers = [106,107]; break;
         case "2": pageNumbers = [107,108]; break;
         case "3": pageNumbers = [109,110]; break;
@@ -316,10 +313,6 @@ function loadActivityUnit(unitNumber) {
         case "6": pageNumbers = [115,116]; break;
         case "7": pageNumbers = [117,118]; break;
         case "8": pageNumbers = [119,120]; break;
-        case "9": pageNumbers = [121,122]; break;
-        case "10": pageNumbers = [123,124]; break;
-        case "11": pageNumbers = [125,126]; break;
-        case "12": pageNumbers = [127,128]; break;
         default: pageNumbers = []; break;
     }
 
