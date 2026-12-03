@@ -1,0 +1,177 @@
+{
+    "book": "student-book",
+    "unit": 1,
+    "page": 9,
+    "title": "Listening - Company Profile",
+    "activities": [
+        {
+            "id": "activity-01",
+            "type": "multiple-choice",
+            "title": "Listening Comprehension",
+            "instructions": "Listen to the recording and answer questions 1–9.",
+             "media": {
+                "type": "audio",
+                "src": "../audios/student-book-audios/unit_1/page9_Track_1.2.mp3",
+                "controls": true,
+                "download": false,
+                "playbackSpeed": [0.75, 1, 1.25, 1.5]
+            },
+            "questions": [
+                {
+                    "question": "How old is the company?",
+                    "options": [
+                        "Option A",
+                        "over 150 years old",
+                        "Option C"
+                                        ],
+                    "answer": 1
+                },
+                {
+                    "question": "What products does it produce?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                   ],
+                    "answer": 0
+                },
+                {
+                    "question": "What is its annual revenue?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                             ],
+                    "answer": 0
+                },
+                {
+                    "question": "Where is the head office?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                          ],
+                    "answer": 0
+                },
+                {
+                    "question": "How many factories does it have?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                        
+                    ],
+                    "answer": 0
+                },
+                {
+                    "question": "How many employees does it have?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                     
+                    ],
+                    "answer": 0
+                },
+                {
+                    "question": "Is employee training important for the company?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                   
+                    ],
+                    "answer": 0
+                },
+                {
+                    "question": "Does the company help local communities?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                    
+                    ],
+                    "answer": 0
+                },
+                {
+                    "question": "Is it a green company?",
+                    "options": [
+                        "Option A",
+                        "Option B",
+                        "Option C"
+                    
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+
+        {
+    "id": "activity-02",
+    "type": "short-answer",
+    "title": "Listening - Company Information",
+    "instructions": "Listen to the conversation and write the information about the company.",
+         "media": {
+                "type": "audio",
+                "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3",
+                "controls": true,
+                "download": false,
+                "playbackSpeed": [0.75, 1, 1.25, 1.5]
+            },    
+    "questions": [
+        {
+            "question": "Number of countries:",
+            "answer": "165"
+        },
+        {
+            "question": "Number of factories:",
+            "answer": "89"
+        },
+        {
+            "question": "Number of employees:",
+            "answer": "305000"
+        },
+        {
+            "question": "Annual sales:",
+            "answer": "17.8 billion"
+        }
+    ]
+},
+
+{
+    "id": "activity-05",
+    "type": "cloze",
+    "title": "Asking Someone to Repeat Information",
+    "instructions": "Listen again and complete the expressions for asking somebody to repeat the information.",
+    "media": {
+        "type": "audio",
+        "src": "../audios/student-book-audios/unit_1/page9_Track_1.3.mp3",
+        "controls": true,
+        "download": false,
+        "playbackSpeed": [0.75, 1, 1.25, 1.5]
+    },
+    "questions": [
+        {
+            "text": "1. Sorry, can you {{blank}}?",
+            "answer": ["say that again"]
+        },
+        {
+            "text": "2. Sorry, can you {{blank}} a bit {{blank}}?",
+            "answer": ["speak", "more slowly"]
+        },
+        {
+            "text": "3. Sorry, {{blank}} employees do you have?",
+            "answer": ["how many"]
+        },
+        {
+            "text": "4. And {{blank}} your annual sales {{blank}}?",
+            "answer": ["what are", "again"]
+        }
+    ]
+}
+
+
+        
+        
+    ]
+}
