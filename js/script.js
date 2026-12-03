@@ -270,6 +270,7 @@ function loadStudentUnit(unitNumber) {
 
     let pageNumbers = [];
     switch(unitNumber) {
+        case "0": pageNumbers = [4,5,6,7,8,9]; break;   
         case "1": pageNumbers = [4,5,6,7,8,9]; break;
         case "2": pageNumbers = [12,13,14,15,16,17]; break;
         case "3": pageNumbers = [18,19,20,21,22,23,24,25]; break;
