@@ -853,8 +853,11 @@ const hideVideoBtn = document.getElementById("hide-video-btn");
 function showVideoPlayer() {
     videoPlayer.style.display = "block";
     hideVideoBtn.style.display = "inline-block";
-}
 
+    // Disable video downloading
+    videoPlayer.setAttribute("controlsList", "nodownload");
+    videoPlayer.setAttribute("disablePictureInPicture", "");
+}
 // Hide video player when hide button is clicked
 hideVideoBtn.addEventListener("click", () => {
     videoPlayer.pause();
